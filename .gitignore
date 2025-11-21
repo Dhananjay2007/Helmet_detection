@@ -1,0 +1,2 @@
+# Ignore large YOLO weight checkpoints
+runs/detect/**/weights/*.pt
